@@ -1,0 +1,5 @@
+estratégia              vit   dur  esquivas bloqueios contra cobertura(s) ataques-perdidos energia-desperdiçada aberturas-perdidas
+Kairo (impulsivo)       50% 17.7s      0.2       0.0    1.1          0.0              9.9                 35.8                0.1
+Nova (estrategista)     40% 23.7s      0.3       1.0    1.3          1.7              9.5                 66.2                0.7
+Atirador (cauteloso)    57% 24.2s      0.8       0.1    1.1          0.7             11.2                 93.1                0.7
+Kairo paciente          53% 16.8s      0.9       0.0    1.0          0.0              9.3                 17.4                0.2

@@ -1,0 +1,15 @@
+  ✓ Sora e Torque importados a partir do texto da IA (com crases em volta)
+  ✓ aparência original preservada (cabelo, cabeça, acessórios)
+  ✓ elemento, gesto e efeito escolhidos pelo criador mantidos
+  ✓ custos vêm do catálogo (8 e 13 pontos)
+
+           dist   corre  esquivas/min  bloqueios/min  espada/min  vitórias
+  Sora     4.3   37%      16.1           0.0          14.2       33/40
+  Torque   4.3   2%      1.2           4.1          15.6       7/40
+  usos de habilidade  Sora: 291/220/11  Torque: 26/48/33  duração média 45s
+  ✓ Sora (evasiva) corre muito mais que Torque (defensivo)
+  ✓ Sora esquiva mais
+  ✓ Torque bloqueia mais
+  ✓ as seis habilidades são usadas
+  ✓ nenhum dos dois vence sempre
+Teste obrigatório passou.

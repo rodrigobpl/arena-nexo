@@ -1,0 +1,6 @@
+Distrito Prisma    agres 57%  defen 30%  caute 58%  evasi 70%  estra 45%  equil 40% | dur 26s | sem visão 16% | dentro de bloqueio 0
+Núcleo Vetor       agres 60%  defen 38%  caute 68%  evasi 60%  estra 37%  equil 37% | dur 26s | sem visão 22% | dentro de bloqueio 0
+Fábrica Cinética   agres 62%  defen 40%  caute 47%  evasi 68%  estra 42%  equil 42% | dur 26s | sem visão 18% | dentro de bloqueio 0
+Jardim de Dados    agres 62%  defen 38%  caute 60%  evasi 62%  estra 37%  equil 42% | dur 28s | sem visão 18% | dentro de bloqueio 0
+Ponte Neon         agres 57%  defen 38%  caute 50%  evasi 62%  estra 40%  equil 53% | dur 22s | sem visão 19% | dentro de bloqueio 0
+Maior desvio de 50% em qualquer arena: 20 pontos
